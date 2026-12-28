@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>سياسة الخصوصية - Chat</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body {
+      background: #000;
+      color: #fff;
+      min-height: 100vh;
+      padding: 20px 16px 40px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* خلفية متحركة */
+    body::before {
+      content: '';
+      position: fixed;
+      top: -50%;
+      right: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle at 30% 30%, rgba(255,107,0,0.25), transparent 40%),
+                  radial-gradient(circle at 70% 70%, rgba(204,0,0,0.25), transparent 40%);
+      animation: rotate 25s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      font-size: 64px;
+      font-weight: 900;
+      background: linear-gradient(90deg, #ff6b00, #ff2d00, #cc0000);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -2px;
+    }
+
+    .logo-sub {
+      color: #888;
+      font-size: 13px;
+      margin-top: 4px;
+      letter-spacing: 2px;
+    }
+
+    .card {
+      background: rgba(10,10,10,0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255,107,0,0.3);
+      border-radius: 28px;
+      padding: 28px 22px;
+      max-width: 760px;
+      margin: 0 auto;
+      box-shadow: 0 20px 60px rgba(255,107,0,0.2);
+    }
+
+    h1 {
+      font-size: 22px;
+      color: #ff6b00;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .last-update {
+      text-align: center;
+      color: #666;
+      font-size: 12px;
+      margin-bottom: 22px;
+    }
+
+    .intro {
+      background: rgba(255,107,0,0.08);
+      border: 1px solid rgba(255,107,0,0.3);
+      border-radius: 16px;
+      padding: 14px;
+      font-size: 14px;
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    .contact-box {
+      background: linear-gradient(135deg, rgba(255,107,0,0.15), rgba(204,0,0,0.15));
+      border: 1px solid rgba(255,107,0,0.4);
+      border-radius: 16px;
+      padding: 16px;
+      font-size: 14px;
+      line-height: 2;
+      margin-bottom: 24px;
+    }
+
+    .contact-box strong { color: #ff6b00; }
+
+    h2 {
+      color: #ff6b00;
+      font-size: 17px;
+      margin: 24px 0 10px;
+      padding-right: 10px;
+      border-right: 4px solid #cc0000;
+      border-radius: 4px;
+    }
+
+    p, li {
+      font-size: 14px;
+      line-height: 1.9;
+      color: #ddd;
+    }
+
+    ul {
+      padding-right: 22px;
+      margin-bottom: 12px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    li::marker { color: #ff6b00; }
+
+    a {
+      color: #ff6b00;
+      text-decoration: none;
+      border-bottom: 1px dashed #ff6b00;
+    }
+
+    a:hover { color: #fff; }
+
+    .footer {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 13px;
+      color: #888;
+      line-height: 2;
+    }
+
+    .footer .brand {
+      color: #ff6b00;
+      font-weight: 700;
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #ff6b00, transparent);
+      margin: 22px 0;
+    }
+
+    @media (max-width: 480px) {
+      .logo { font-size: 52px; }
+      .card { padding: 24px 18px; }
+      h1 { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="logo">Chat</div>
+    <div class="logo-sub">S Y S T E M</div>
+  </div>
+
+  <div class="card">
+
+    <h1>سياسة الخصوصية</h1>
+    <p class="last-update">آخر تحديث: 28 ديسمبر 2026</p>
+
+    <div class="intro">
+      باستخدامك تطبيق <strong>Chat</strong> فإنك توافق على سياسة الخصوصية الموضحة في هذه الصفحة. يرجى قراءتها بعناية.
+    </div>
+
+    <div class="contact-box">
+      <strong>اسم المطور:</strong> Chat<br>
+      <strong>البريد الإلكتروني للخصوصية:</strong> abdoali9000d@gmail.com<br>
+      <strong>رابط حذف الحساب:</strong> <a href="./delete-account.html">طلب حذف الحساب</a>
+    </div>
+
+    <h2>1. مقدمة</h2>
+    <p>مرحباً بك في تطبيق Chat، وهو تطبيق يتيح للمستخدمين التواصل من خلال المحادثات الخاصة والغرف الجماعية. نحن نحترم خصوصية المستخدمين ونسعى إلى حماية معلوماتهم الشخصية.</p>
+
+    <h2>2. المعلومات التي نجمعها</h2>
+    <ul>
+      <li>البريد الإلكتروني المستخدم في إنشاء الحساب وتسجيل الدخول.</li>
+      <li>اسم المستخدم والاسم الظاهر داخل التطبيق.</li>
+      <li>الرسائل والمحادثات المرسلة داخل الغرف العامة والخاصة.</li>
+      <li>المعلومات الضرورية لتشغيل الحساب وتقديم خدمات التطبيق.</li>
+    </ul>
+
+    <h2>3. كيفية استخدام المعلومات</h2>
+    <ul>
+      <li>إنشاء حساب المستخدم وإدارة تسجيل الدخول.</li>
+      <li>تشغيل المحادثات الخاصة والعامة.</li>
+      <li>عرض أسماء المستخدمين داخل التطبيق.</li>
+      <li>إرسال الإشعارات المتعلقة بالتطبيق عند توفرها.</li>
+      <li>تحسين أداء التطبيق ومعالجة المشكلات التقنية.</li>
+      <li>منع إساءة الاستخدام والحفاظ على بيئة آمنة.</li>
+    </ul>
+
+    <h2>4. تخزين البيانات</h2>
+    <p>يستخدم تطبيق Chat خدمة Supabase لتخزين وإدارة البيانات المرتبطة بالتطبيق، بما في ذلك بيانات الحسابات والرسائل والمحادثات، وفقاً لإعدادات قاعدة البيانات المعتمدة.</p>
+    <p>تُنقل البيانات عبر اتصالات مشفرة (TLS/HTTPS)، وتُطبّق قواعد أمان على مستوى الصفوف (Row Level Security) لضمان أن كل مستخدم يصل إلى بياناته الخاصة فقط.</p>
+
+    <h2>5. خصوصية الرسائل والمحادثات</h2>
+    <ul>
+      <li>تظهر رسائل الغرف العامة للمستخدمين المسموح لهم بدخولها.</li>
+      <li>تُخصص المحادثات الخاصة للمشاركين فيها.</li>
+      <li>يجب عدم مشاركة كلمات المرور أو المعلومات الحساسة داخل المحادثات.</li>
+      <li>قد تتم مراجعة المحتوى عند الضرورة للتحقيق في البلاغات أو معالجة إساءة الاستخدام وفقاً للقوانين.</li>
+    </ul>
+    <p>وصف المحادثة بأنها خاصة لا يعني بالضرورة أنها مشفرة من طرف إلى طرف.</p>
+
+    <h2>6. مشاركة المعلومات</h2>
+    <p>لا نبيع المعلومات الشخصية للمستخدمين. وقد تتم معالجة بعض البيانات بواسطة مقدمي الخدمات التقنية الضروريين لتشغيل التطبيق، مثل Supabase، بالقدر اللازم لتقديم الخدمة.</p>
+    <p>كما قد نفصح عن المعلومات إذا كان ذلك مطلوباً بموجب القوانين.</p>
+
+    <h2>7. حماية المعلومات</h2>
+    <p>نسعى إلى حماية بيانات المستخدمين من الوصول غير المصرح به أو الاستخدام أو التعديل أو الإفصاح غير المشروع من خلال وسائل الحماية التقنية والإدارية المناسبة. ومع ذلك، لا يمكن ضمان أمان البيانات على الإنترنت بنسبة 100%.</p>
+
+    <h2>8. الاحتفاظ بالبيانات</h2>
+    <p>نحتفظ بالبيانات طالما كانت ضرورية لتشغيل التطبيق وتقديم خدماته أو للوفاء بالالتزامات القانونية أو معالجة النزاعات ومنع إساءة الاستخدام.</p>
+
+    <h2>9. حذف الحساب والبيانات</h2>
+    <p>يمكنك طلب حذف حسابك وبياناتك الشخصية في أي وقت عبر:</p>
+    <ul>
+      <li>صفحة طلب الحذف: <a href="./delete-account.html">اضغط هنا</a></li>
+      <li>أو مراسلتنا عبر البريد الإلكتروني: <strong>abdoali9000d@gmail.com</strong></li>
+    </ul>
+    <p>ستتم مراجعة طلب الحذف واتخاذ الإجراء المناسب خلال مدة معقولة، وقد يتم الاحتفاظ ببعض المعلومات إذا كان ذلك ضرورياً لأسباب قانونية أو أمنية مشروعة.</p>
+
+    <h2>10. مسؤولية المستخدم</h2>
+    <ul>
+      <li>المحافظة على سرية بيانات تسجيل الدخول.</li>
+      <li>عدم مشاركة المعلومات الشخصية الحساسة.</li>
+      <li>عدم استخدام التطبيق في أنشطة مخالفة للقانون.</li>
+      <li>احترام خصوصية المستخدمين الآخرين.</li>
+      <li>الإبلاغ عن أي إساءة استخدام أو نشاط مشبوه.</li>
+    </ul>
+
+    <h2>11. خصوصية الأطفال</h2>
+    <p>لا يستهدف التطبيق الأطفال دون السن المسموح به قانوناً لاستخدام الخدمات الرقمية في بلدهم. وإذا تبين لنا جمع بيانات طفل دون السن المسموح به، فسنتخذ الإجراءات المناسبة وفقاً للقوانين المعمول بها.</p>
+
+    <h2>12. التعديلات على سياسة الخصوصية</h2>
+    <p>نحتفظ بحق تحديث أو تعديل سياسة الخصوصية عند الحاجة، وسيتم نشر النسخة المحدثة في هذه الصفحة مع تعديل تاريخ آخر تحديث.</p>
+
+    <h2>13. التواصل معنا</h2>
+    <p>لأي استفسارات تتعلق بالخصوصية أو لطلب حذف الحساب والبيانات، يمكنك التواصل مع إدارة تطبيق Chat عبر:</p>
+    <p>البريد الإلكتروني: <strong>abdoali9000d@gmail.com</strong></p>
+
+    <hr>
+
+    <div class="footer">
+      <div class="brand">Chat</div>
+      <div>خصوصيتك حقك</div>
+      <div>جميع الحقوق محفوظة © 2026</div>
+      <div>نشكرك على ثقتك واستخدامك لتطبيق Chat</div>
+    </div>
+
+  </div>
+
+</body>
+</html>
