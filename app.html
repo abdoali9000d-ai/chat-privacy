@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', system-ui, sans-serif; }
+    body {
+      background: #000; color: #fff;
+      min-height: 100vh;
+      padding-bottom: 70px;
+    }
+    .header {
+      background: linear-gradient(90deg, #ff6b00, #cc0000);
+      padding: 16px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: 800;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .content { padding: 20px; }
+    .placeholder {
+      background: #111;
+      border-radius: 20px;
+      padding: 40px 20px;
+      text-align: center;
+      color: #666;
+    }
+    .nav {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: #0a0a0a;
+      border-top: 1px solid #222;
+      display: flex;
+      justify-content: space-around;
+      padding: 8px 0;
+      z-index: 20;
+    }
+    .nav-item {
+      flex: 1;
+      text-align: center;
+      padding: 8px;
+      cursor: pointer;
+      color: #666;
+      font-size: 12px;
+      transition: 0.3s;
+    }
+    .nav-item.active { color: #ff6b00; }
+    .nav-item .icon { font-size: 22px; display: block; margin-bottom: 4px; }
+  </style>
+</head>
+<body>
+  <div class="header">Chat</div>
+
+  <div class="content">
+    <div class="placeholder">
+      <h2>مرحباً بك في Chat</h2>
+      <p style="margin-top:10px;">التطبيق قيد التطوير</p>
+    </div>
+  </div>
+
+  <div class="nav">
+    <div class="nav-item active" onclick="switchTab('home')">
+      <span class="icon">🏠</span> الرئيسية
+    </div>
+    <div class="nav-item" onclick="switchTab('posts')">
+      <span class="icon">📝</span> المنشورات
+    </div>
+    <div class="nav-item" onclick="switchTab('chat')">
+      <span class="icon">💬</span> الشات
+    </div>
+    <div class="nav-item" onclick="switchTab('messages')">
+      <span class="icon">✉️</span> الرسائل
+    </div>
+  </div>
+
+  <script>
+    window.switchTab = (tab) => {
+      document.querySelectorAll('.nav-item').forEach(el => el.classList.remove('active'));
+      event.currentTarget.classList.add('active');
+    };
+  </script>
+</body>
+</html>
